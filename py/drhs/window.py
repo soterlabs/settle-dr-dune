@@ -24,8 +24,8 @@ from datetime import date, datetime, timedelta, timezone
 REWARD_START = date(2026, 1, 1)
 REWARD_END = date(2027, 1, 1)
 
-# October 2026 close: events on/after November 1 are outside this window.
-DEFAULT_END = date(2026, 11, 1)
+# November 2026 close: events on/after December 1 are outside this window.
+DEFAULT_END = date(2026, 12, 1)
 LAST_SETTLED_DAY = DEFAULT_END - timedelta(days=1)
 
 
